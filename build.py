@@ -134,3 +134,7 @@ if __name__ == "__main__":
     _indexnow_target = _indexnow_root / "build" / "81544a9028bb51600238ec3bf18dfbef.txt"
     _indexnow_target.parent.mkdir(parents=True, exist_ok=True)
     _indexnow_target.write_bytes(_indexnow_source.read_bytes())
+
+if __name__ == "__main__":
+    from native_layout import optimize_pages
+    optimize_pages("build")
